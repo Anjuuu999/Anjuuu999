@@ -17,8 +17,7 @@ Self-taught first, degree second.
 ### 📫 Let's connect
 
 - [LinkedIn](https://www.linkedin.com/in/anjana-dodammullage-4554143b2/)
--[Email](anjana.20251335@iit.ac.lk) me for opportunities
-)
+- [Email](mailto:anjana.20251335@iit.ac.lk) me for opportunities
 
 ---
 
