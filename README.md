@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hey, I'm Anjana 👋
 
-<!--
-**Anjuuu999/Anjuuu999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught first, degree second.
 
-Here are some ideas to get you started:
+- 🎓 BSc (Hons) Computer Science @ IIT × University of Westminster
+- 🔐 Aspiring Cyber Security Analyst — into GRC, cloud security & threat analysis
+- 🛠️ Building fluency in Java, Python, and web fundamentals
+- 📚 Currently exploring ISO 27001, IAM, and secure software practices
+- 📍 Colombo, Sri Lanka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 What I'm working on
+
+- Foundations in cybersecurity through structured learning and self-directed study
+- Small projects that solve real problems, one at a time
+- Getting my hands dirty with the tools the industry actually uses
+
+### 📫 Let's connect
+
+- [LinkedIn](https://www.linkedin.com/in/anjana-dodammullage-4554143b2/)
+-[Email](anjana.20251335@iit.ac.lk) me for opportunities
+)
+
+---
+
+*"Small things that actually work" > "big things that don't ship."*
