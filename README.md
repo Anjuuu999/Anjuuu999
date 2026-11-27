@@ -16,7 +16,7 @@ Self-taught first, degree second.
 
 ### 📫 Let's connect
 
-- [LinkedIn]([www.linkedin.com/in/anjana-sithruwan](https://www.linkedin.com/in/anjana-sithruwan))
+- [LinkedIn](www.linkedin.com/in/anjana-sithruwan)
 - [Email](mailto:anjana.20251335@iit.ac.lk) me for opportunities
 
 ---
