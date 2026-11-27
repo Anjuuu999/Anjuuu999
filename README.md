@@ -15,8 +15,6 @@ Self-taught first, degree second.
 - Getting my hands dirty with the tools the industry actually uses
 
 ### 📫 Let's connect
-
-- [LinkedIn](www.linkedin.com/in/anjana-sithruwan)
 - [Email](mailto:anjana.20251335@iit.ac.lk) me for opportunities
 
 ---
